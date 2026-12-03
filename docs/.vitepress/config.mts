@@ -5,7 +5,6 @@ export default defineConfig({
   title: 'Monitorización con Zabbix',
   description: 'Guía de Monitorización de Redes y Sistemas: Zabbix, agentes de red y alertas de servicio',
   base: '/guia-monitorizacion-zabbix/',
-  lastUpdated: true,
 
   themeConfig: {
     nav: [
@@ -41,7 +40,6 @@ export default defineConfig({
     },
 
     outline: { label: 'En esta página' },
-    docFooter: { prev: 'Anterior', next: 'Siguiente' },
-    lastUpdatedText: 'Última actualización'
+    docFooter: { prev: 'Anterior', next: 'Siguiente' }
   }
 })
